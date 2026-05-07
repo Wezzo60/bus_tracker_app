@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1015362573596",
+    "project_id": "student-bus-tracker-e03fc",
+    "storage_bucket": "student-bus-tracker-e03fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015362573596:android:68ef1987a22af6ad0296d9",
+        "android_client_info": {
+          "package_name": "com.example.bus_tracker_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4X-WN5eKkc5_7aLqxuBNeJ9fiLXhs3P0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
