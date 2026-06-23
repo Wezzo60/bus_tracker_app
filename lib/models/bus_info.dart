@@ -5,6 +5,8 @@ class BusInfo {
   final String status;
   final String lastUpdated;
   final bool active;
+  final double latitude;
+  final double longitude;
 
   const BusInfo({
     required this.id,
@@ -13,6 +15,7 @@ class BusInfo {
     required this.status,
     required this.lastUpdated,
     required this.active,
+    required this.latitude,
+    required this.longitude,
   });
 }
-

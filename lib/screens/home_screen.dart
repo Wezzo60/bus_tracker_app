@@ -52,7 +52,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     SizedBox(width: 12),
                     Expanded(
                       child: Text(
-                        'Student Bus Tracker',
+                        'UPM Smart Bus Tracker',
                         style: TextStyle(
                           color: Colors.white,
                           fontSize: 26,
@@ -64,7 +64,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
                 const SizedBox(height: 10),
                 Text(
-                  'Track your campus bus live',
+                  'Track UPM campus bus live',
                   style: TextStyle(
                     color: Colors.white.withOpacity(0.92),
                     fontSize: 15,
@@ -111,21 +111,14 @@ class _HomeScreenState extends State<HomeScreen> {
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: const [
                       Text(
-                        'Available Buses',
+                        'UPM Bus Routes',
                         style: TextStyle(
                           fontSize: 22,
                           fontWeight: FontWeight.w700,
                           color: AppColors.textDark,
                         ),
                       ),
-                      Text(
-                        'Live Data',
-                        style: TextStyle(
-                          fontSize: 15,
-                          color: AppColors.textMuted,
-                          fontWeight: FontWeight.w500,
-                        ),
-                      ),
+                      
                     ],
                   ),
                   const SizedBox(height: 16),

@@ -29,6 +29,8 @@ class FirebaseBusService {
           status: busData['status'] ?? '',
           lastUpdated: busData['lastUpdated'] ?? '',
           active: busData['active'] ?? false,
+          latitude: (busData['latitude'] ?? 0).toDouble(),
+          longitude: (busData['longitude'] ?? 0).toDouble(),
         );
       }).toList();
     });

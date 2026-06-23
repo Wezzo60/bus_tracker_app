@@ -55,7 +55,7 @@ class _SplashScreenState extends State<SplashScreen> {
                 ),
                 const SizedBox(height: 24),
                 const Text(
-                  'Student Bus Tracker',
+                  'UPM Smart Bus Tracker',
                   style: TextStyle(
                     color: Colors.white,
                     fontSize: 28,

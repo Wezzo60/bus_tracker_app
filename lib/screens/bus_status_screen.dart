@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
+import '../data/route_data.dart';
 import '../models/bus_info.dart';
 import '../theme/app_colors.dart';
 import '../widgets/detail_tile.dart';
-import '../widgets/stop_tile.dart';
 import 'live_bus_location_screen.dart';
 
 class BusStatusScreen extends StatelessWidget {
@@ -12,6 +12,10 @@ class BusStatusScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final routeInfo = RouteData.routes[bus.id] ?? {};
+    final frequency = routeInfo['frequency'] ?? 'Not available';
+    final hours = routeInfo['hours'] ?? 'Not available';
+
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.transparent,
@@ -29,6 +33,7 @@ class BusStatusScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            // keep your top pink bus card
             Container(
               width: double.infinity,
               padding: const EdgeInsets.all(20),
@@ -41,69 +46,34 @@ class BusStatusScreen extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Row(
-                    children: [
-                      Container(
-                        width: 52,
-                        height: 52,
-                        decoration: const BoxDecoration(
-                          color: Colors.white24,
-                          shape: BoxShape.circle,
-                        ),
-                        child: const Icon(
-                          Icons.directions_bus,
-                          color: Colors.white,
-                        ),
-                      ),
-                      const SizedBox(width: 14),
-                      Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          const Text(
-                            'Active Bus',
-                            style: TextStyle(color: Colors.white70, fontSize: 14),
-                          ),
-                          Text(
-                            bus.id,
-                            style: const TextStyle(
-                              color: Colors.white,
-                              fontSize: 28,
-                              fontWeight: FontWeight.w700,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ],
+                  Text(
+                    bus.id,
+                    style: const TextStyle(
+                      color: Colors.white,
+                      fontSize: 28,
+                      fontWeight: FontWeight.w700,
+                    ),
                   ),
-                  const SizedBox(height: 22),
-                  Row(
-                    children: [
-                      Container(
-                        width: 14,
-                        height: 14,
-                        decoration: BoxDecoration(
-                          color: bus.status == 'Moving'
-                              ? AppColors.successGreen
-                              : Colors.orange,
-                          shape: BoxShape.circle,
-                        ),
-                      ),
-                      const SizedBox(width: 10),
-                      Text(
-                        bus.status == 'Moving'
-                            ? 'Currently Moving'
-                            : 'Currently Stopped',
-                        style: const TextStyle(
-                          color: Colors.white,
-                          fontSize: 18,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                    ],
+                  const SizedBox(height: 8),
+                  Text(
+                    routeInfo['name'] ?? bus.route,
+                    style: const TextStyle(color: Colors.white70, fontSize: 16),
+                  ),
+                  const SizedBox(height: 18),
+                  Text(
+                    bus.status == 'Moving'
+                        ? '🟢 Currently Moving'
+                        : '🟠 Currently Stopped',
+                    style: const TextStyle(
+                      color: Colors.white,
+                      fontSize: 18,
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
                 ],
               ),
             ),
+
             const SizedBox(height: 22),
             const Text(
               'Status Details',
@@ -114,6 +84,7 @@ class BusStatusScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 16),
+
             DetailTile(
               icon: Icons.access_time,
               iconColor: AppColors.primaryPink,
@@ -121,6 +92,7 @@ class BusStatusScreen extends StatelessWidget {
               value: bus.lastUpdated,
             ),
             const SizedBox(height: 14),
+
             DetailTile(
               icon: Icons.location_on_outlined,
               iconColor: AppColors.successGreen,
@@ -128,15 +100,17 @@ class BusStatusScreen extends StatelessWidget {
               value: bus.location,
             ),
             const SizedBox(height: 14),
+
             DetailTile(
               icon: Icons.navigation_outlined,
               iconColor: Colors.deepPurple,
               label: 'Direction',
-              value: bus.route,
+               value: routeInfo['name'] ?? bus.route,
             ),
+
             const SizedBox(height: 22),
             const Text(
-              'Next Stops',
+              'Service Information',
               style: TextStyle(
                 fontSize: 22,
                 fontWeight: FontWeight.w700,
@@ -144,10 +118,24 @@ class BusStatusScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 14),
-            const StopTile(name: 'Library Block'),
-            const StopTile(name: 'Engineering Faculty'),
-            const StopTile(name: 'Admin Building'),
+
+            DetailTile(
+              icon: Icons.repeat,
+              iconColor: AppColors.primaryPink,
+              label: 'Bus Frequency',
+              value: frequency,
+            ),
+            const SizedBox(height: 14),
+
+            DetailTile(
+              icon: Icons.schedule,
+              iconColor: Colors.orange,
+              label: 'Operating Hours',
+              value: hours,
+            ),
+
             const SizedBox(height: 24),
+
             SizedBox(
               width: double.infinity,
               child: ElevatedButton.icon(
@@ -167,9 +155,9 @@ class BusStatusScreen extends StatelessWidget {
                     ),
                   );
                 },
-                icon: const Icon(Icons.map_outlined),
+                icon: const Icon(Icons.route),
                 label: const Text(
-                  'View Live Location',
+                  'View Route',
                   style: TextStyle(fontWeight: FontWeight.w600),
                 ),
               ),
@@ -180,4 +168,3 @@ class BusStatusScreen extends StatelessWidget {
     );
   }
 }
-
