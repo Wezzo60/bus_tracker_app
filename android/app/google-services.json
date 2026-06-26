@@ -1,6 +1,7 @@
 {
   "project_info": {
     "project_number": "1015362573596",
+    "firebase_url": "https://student-bus-tracker-e03fc-default-rtdb.asia-southeast1.firebasedatabase.app",
     "project_id": "student-bus-tracker-e03fc",
     "storage_bucket": "student-bus-tracker-e03fc.firebasestorage.app"
   },

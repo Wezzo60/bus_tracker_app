@@ -46,6 +46,7 @@ class DefaultFirebaseOptions {
     messagingSenderId: '1015362573596',
     projectId: 'student-bus-tracker-e03fc',
     authDomain: 'student-bus-tracker-e03fc.firebaseapp.com',
+    databaseURL: 'https://student-bus-tracker-e03fc-default-rtdb.asia-southeast1.firebasedatabase.app',
     storageBucket: 'student-bus-tracker-e03fc.firebasestorage.app',
     measurementId: 'G-V3EZTRXKT3',
   );
@@ -55,9 +56,9 @@ class DefaultFirebaseOptions {
     appId: '1:1015362573596:android:68ef1987a22af6ad0296d9',
     messagingSenderId: '1015362573596',
     projectId: 'student-bus-tracker-e03fc',
+    databaseURL: 'https://student-bus-tracker-e03fc-default-rtdb.asia-southeast1.firebasedatabase.app',
     storageBucket: 'student-bus-tracker-e03fc.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyAb8V5n5XzeWJyvNBu7pOSjEGqQFDGsQvg',
     appId: '1:1015362573596:ios:3af8384d1bef7e480296d9',
@@ -82,6 +83,7 @@ class DefaultFirebaseOptions {
     messagingSenderId: '1015362573596',
     projectId: 'student-bus-tracker-e03fc',
     authDomain: 'student-bus-tracker-e03fc.firebaseapp.com',
+    databaseURL: 'https://student-bus-tracker-e03fc-default-rtdb.asia-southeast1.firebasedatabase.app',
     storageBucket: 'student-bus-tracker-e03fc.firebasestorage.app',
     measurementId: 'G-7LF1G4GYWN',
   );
