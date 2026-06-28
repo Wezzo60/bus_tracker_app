@@ -24,7 +24,7 @@ class FirebaseBusService {
           location: firebaseData['location'] ?? 'PUTRA FOOD COURT',
           status: firebaseData['status'] ?? 'Waiting',
           lastUpdated: firebaseData['lastUpdated'] ?? 'Not updated',
-          active: firebaseData['active'] ?? false,
+          active: firebaseData['active'] == true,
           latitude: (firebaseData['latitude'] ?? 0).toDouble(),
           longitude: (firebaseData['longitude'] ?? 0).toDouble(),
         );

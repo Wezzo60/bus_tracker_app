@@ -61,9 +61,11 @@ class BusStatusScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: 18),
                   Text(
-                    bus.status == 'Moving'
-                        ? '🟢 Currently Moving'
-                        : '🟠 Currently Stopped',
+                    !bus.active
+                        ? '🔴 Out of Service'
+                        : bus.status == 'Moving'
+                            ? '🟢 Currently Moving'
+                            : '🟠 Currently Stopped',
                     style: const TextStyle(
                       color: Colors.white,
                       fontSize: 18,
