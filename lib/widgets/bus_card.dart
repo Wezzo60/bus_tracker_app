@@ -13,6 +13,7 @@ class BusCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final routeInfo = RouteData.routes[bus.id] ?? {};
     final routeName = routeInfo['name'] ?? bus.route;
+    final bool inService = bus.lastUpdated != 'Not updated';
 
     return InkWell(
       borderRadius: BorderRadius.circular(20),
@@ -74,12 +75,10 @@ class BusCard extends StatelessWidget {
                       ),
                       const SizedBox(width: 12),
                       Text(
-                        bus.active ? 'In Service' : 'Out of Service',
+                        inService ? 'In Service' : 'Out of Service',
                         style: TextStyle(
-                          color: bus.active
-                              ? AppColors.successGreen
-                              : AppColors.textMuted,
-                          fontWeight: FontWeight.w600,
+                          color: inService ? Colors.green : Colors.red,
+                          fontWeight: FontWeight.bold,
                         ),
                       ),
                     ],

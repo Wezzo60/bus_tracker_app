@@ -5,16 +5,52 @@ class RouteData {
       'frequency': 'Every 30 Minutes',
       'hours': '7:00 AM - 11:00 PM',
       'stops': [
-        'PUTRA FOOD COURT',
-        'HENTIAN KTAG',
-        'HENTIAN IBS',
-        'HENTIAN FBMK',
-        'HENTIAN FSKTM',
-        'HENTIAN FAKULTI SAINS',
-        'HENTIAN PSAS',
-        'HENTIAN FSTM',
-        'HENTIAN DEWAN',
-      ]
+        {
+          'name': 'PUTRA FOOD COURT',
+          'lat': 3.0288,
+          'lng': 101.7092,
+        },
+        {
+          'name': 'HENTIAN KTAG',
+          'lat': 3.0295,
+          'lng': 101.7088,
+        },
+        {
+          'name': 'HENTIAN IBS',
+          'lat': 3.0302,
+          'lng': 101.7084,
+        },
+        {
+          'name': 'HENTIAN FBMK',
+          'lat': 3.0310,
+          'lng': 101.7080,
+        },
+        {
+          'name': 'HENTIAN FSKTM',
+          'lat': 3.0318,
+          'lng': 101.7076,
+        },
+        {
+          'name': 'HENTIAN FAKULTI SAINS',
+          'lat': 3.0326,
+          'lng': 101.7072,
+        },
+        {
+          'name': 'HENTIAN PSAS',
+          'lat': 3.0334,
+          'lng': 101.7068,
+        },
+        {
+          'name': 'HENTIAN FSTM',
+          'lat': 3.0342,
+          'lng': 101.7064,
+        },
+        {
+          'name': 'HENTIAN DEWAN',
+          'lat': 3.0350,
+          'lng': 101.7060,
+        },
+      ],
     },
 
     'ROUTE-3A': {
@@ -22,15 +58,15 @@ class RouteData {
       'frequency': 'Every 45 Minutes',
       'hours': '7:00 AM - 10:30 PM',
       'stops': [
-        'HENTIAN K10',
-        'HENTIAN FRSB',
-        'HENTIAN FBMK',
-        'HENTIAN FSKTM',
-        'HENTIAN FAKULTI SAINS',
-        'HENTIAN PSAS',
-        'HENTIAN FSTM',
-        'HENTIAN DEWAN BESAR',
-      ]
+        {'name': 'HENTIAN K10', 'lat': 3.0260, 'lng': 101.7130},
+        {'name': 'HENTIAN FRSB', 'lat': 3.0270, 'lng': 101.7115},
+        {'name': 'HENTIAN FBMK', 'lat': 3.0310, 'lng': 101.7080},
+        {'name': 'HENTIAN FSKTM', 'lat': 3.0318, 'lng': 101.7076},
+        {'name': 'HENTIAN FAKULTI SAINS', 'lat': 3.0326, 'lng': 101.7072},
+        {'name': 'HENTIAN PSAS', 'lat': 3.0334, 'lng': 101.7068},
+        {'name': 'HENTIAN FSTM', 'lat': 3.0342, 'lng': 101.7064},
+        {'name': 'HENTIAN DEWAN BESAR', 'lat': 3.0350, 'lng': 101.7060},
+      ],
     },
 
     'ROUTE-3B': {
@@ -38,15 +74,15 @@ class RouteData {
       'frequency': 'Every 45 Minutes',
       'hours': '7:00 AM - 10:30 PM',
       'stops': [
-        'HENTIAN DEWAN BESAR',
-        'HENTIAN FSTM',
-        'HENTIAN PSAS',
-        'HENTIAN FAKULTI SAINS',
-        'HENTIAN FSKTM',
-        'HENTIAN FBMK',
-        'HENTIAN FRSB',
-        'HENTIAN K10',
-      ]
+        {'name': 'HENTIAN DEWAN BESAR', 'lat': 3.0350, 'lng': 101.7060},
+        {'name': 'HENTIAN FSTM', 'lat': 3.0342, 'lng': 101.7064},
+        {'name': 'HENTIAN PSAS', 'lat': 3.0334, 'lng': 101.7068},
+        {'name': 'HENTIAN FAKULTI SAINS', 'lat': 3.0326, 'lng': 101.7072},
+        {'name': 'HENTIAN FSKTM', 'lat': 3.0318, 'lng': 101.7076},
+        {'name': 'HENTIAN FBMK', 'lat': 3.0310, 'lng': 101.7080},
+        {'name': 'HENTIAN FRSB', 'lat': 3.0270, 'lng': 101.7115},
+        {'name': 'HENTIAN K10', 'lat': 3.0260, 'lng': 101.7130},
+      ],
     },
 
     'ROUTE-4': {
@@ -54,13 +90,13 @@ class RouteData {
       'frequency': 'Every 60 Minutes',
       'hours': '7:30 AM - 10:30 PM',
       'stops': [
-        'KTMB',
-        'HENTIAN KAA/FBMK',
-        'HENTIAN DEWAN BESAR',
-        'HENTIAN FSTM',
-        'HENTIAN PSAS',
-        'HENTIAN FAKULTI SAINS',
-      ]
+        {'name': 'KTMB', 'lat': 3.0210, 'lng': 101.7140},
+        {'name': 'HENTIAN KAA/FBMK', 'lat': 3.0310, 'lng': 101.7080},
+        {'name': 'HENTIAN DEWAN BESAR', 'lat': 3.0350, 'lng': 101.7060},
+        {'name': 'HENTIAN FSTM', 'lat': 3.0342, 'lng': 101.7064},
+        {'name': 'HENTIAN PSAS', 'lat': 3.0334, 'lng': 101.7068},
+        {'name': 'HENTIAN FAKULTI SAINS', 'lat': 3.0326, 'lng': 101.7072},
+      ],
     },
   };
 }

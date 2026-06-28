@@ -2,36 +2,38 @@ import '../models/bus_info.dart';
 
 const List<BusInfo> demoBuses = [
   BusInfo(
-    id: 'BUS-301',
-    route: 'North Route',
-    location: 'Main Campus Area',
+    id: 'ROUTE-1',
+    route: 'PFC ↔ Main Campus',
+    location: 'PUTRA FOOD COURT',
     status: 'Moving',
-    lastUpdated: '10:19 PM',
-    active: true,
+    lastUpdated: '09:15 PM',
+    active: true, // In Service
   ),
+
   BusInfo(
-    id: 'BUS-302',
-    route: 'South Route',
-    location: 'Main Campus - South Route',
-    status: 'Moving',
-    lastUpdated: '10:17 PM',
-    active: true,
+    id: 'ROUTE-3A',
+    route: 'K10 → Main Campus',
+    location: '',
+    status: 'Waiting',
+    lastUpdated: 'Not updated',
+    active: false, // Out of Service
   ),
+
   BusInfo(
-    id: 'BUS-303',
-    route: 'Library - Engineering',
-    location: 'Library - Engineering Building',
-    status: 'Moving',
-    lastUpdated: '10:15 PM',
-    active: true,
+    id: 'ROUTE-3B',
+    route: 'Main Campus → K10',
+    location: '',
+    status: 'Waiting',
+    lastUpdated: 'Not updated',
+    active: false, // Out of Service
   ),
+
   BusInfo(
-    id: 'BUS-304',
-    route: 'Hostel - Main Campus',
-    location: 'Hostel - Main Campus',
-    status: 'Stopped',
-    lastUpdated: '10:10 PM',
-    active: false,
+    id: 'ROUTE-4',
+    route: 'KTMB ↔ Main Campus',
+    location: '',
+    status: 'Waiting',
+    lastUpdated: 'Not updated',
+    active: false, // Out of Service
   ),
 ];
-

@@ -13,7 +13,7 @@ class LiveBusLocationScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final routeInfo = RouteData.routes[bus.id] ?? {};
-    final stops = List<String>.from(routeInfo['stops'] ?? []);
+    final stops = List<Map<String, dynamic>>.from(routeInfo['stops'] ?? []);
     final frequency = routeInfo['frequency'] ?? 'Not available';
     final hours = routeInfo['hours'] ?? 'Not available';
 
@@ -36,14 +36,32 @@ class LiveBusLocationScreen extends StatelessWidget {
           status = data['status']?.toString() ?? bus.status;
         }
 
-        int currentIndex = stops.indexWhere(
-          (stop) => stop.toLowerCase() == bus.location.toLowerCase(),
-        );
+        int currentIndex = 0;
 
-        if (currentIndex == -1) currentIndex = 0;
+        if (latitude != null && longitude != null) {
+          double shortestDistance = double.infinity;
+
+          for (int i = 0; i < stops.length; i++) {
+            final stop = stops[i];
+
+            final stopLat = stop['lat'];
+            final stopLng = stop['lng'];
+
+            final distance =
+                (latitude - stopLat) * (latitude - stopLat) +
+                (longitude - stopLng) * (longitude - stopLng);
+
+            if (distance < shortestDistance) {
+              shortestDistance = distance;
+              currentIndex = i;
+            }
+          }
+        }
 
         final nextIndex =
-            currentIndex + 1 < stops.length ? currentIndex + 1 : currentIndex;
+            currentIndex < stops.length - 1
+                ? currentIndex + 1
+                : currentIndex;
 
         return Scaffold(
           appBar: AppBar(
@@ -180,7 +198,7 @@ class LiveBusLocationScreen extends StatelessWidget {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
                                 Text(
-                                  stops[index],
+                                  stops[index]['name'],
                                   style: const TextStyle(
                                     fontSize: 18,
                                     fontWeight: FontWeight.w700,
