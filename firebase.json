@@ -1,1 +1,37 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"student-bus-tracker-e03fc","appId":"1:1015362573596:android:68ef1987a22af6ad0296d9","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"student-bus-tracker-e03fc","configurations":{"android":"1:1015362573596:android:68ef1987a22af6ad0296d9","web":"1:1015362573596:web:38e890b09cfae3640296d9","windows":"1:1015362573596:web:f5989ea0afe158d50296d9"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "student-bus-tracker-e03fc",
+          "appId": "1:1015362573596:android:68ef1987a22af6ad0296d9",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "student-bus-tracker-e03fc",
+          "configurations": {
+            "android": "1:1015362573596:android:68ef1987a22af6ad0296d9",
+            "web": "1:1015362573596:web:38e890b09cfae3640296d9",
+            "windows": "1:1015362573596:web:f5989ea0afe158d50296d9"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
